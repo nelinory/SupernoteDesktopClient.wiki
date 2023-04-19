@@ -1,3 +1,3 @@
 ## Welcome to SupernoteDesktopClient
 
-- [[FAQ]]
+- [[Frequently asked questions|FAQ]]
