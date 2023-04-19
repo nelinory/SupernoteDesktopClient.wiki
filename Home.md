@@ -1,1 +1,4 @@
-Welcome to the SupernoteDesktopClient wiki!
+## Welcome to SupernoteDesktopClient
+
+- [[Quick Start|Quick-Start]]
+- [[FAQ]]
