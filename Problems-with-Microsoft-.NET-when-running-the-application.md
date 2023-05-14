@@ -1,5 +1,5 @@
 If you do not have .NET 6 installed, in most cases when you start SDC you will get the following dialog:  
-<img src="https://github.com/nelinory/SupernoteDesktopClient/raw/development/_Screenshots/wiki_NET_6_not_found.png" alt=".NET Runtime Install"/>  
+<img src="https://github.com/nelinory/SupernoteDesktopClient/raw/main/_Screenshots/wiki_NET_6_not_found.png" alt=".NET Runtime Install"/>  
 Just click **"Yes"** button, download the .NET 6 installation file and run it.
 
 In case you do not get the above dialog and/or the application does not start, then open Terminal and type: `dotnet --info`.  
